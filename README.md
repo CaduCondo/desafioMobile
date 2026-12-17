@@ -2,6 +2,21 @@
 
 Este projeto foi desenvolvido como parte de um desafio técnico de **QA Automation Engineer**, com foco em automação de testes mobile, boas práticas de arquitetura e integração contínua.
 
+<!-- vitrine -->
+> 🔗 **[Ver o relatório Allure da última execução](https://caducondo.github.io/desafioMobile/)**: gerado e publicado pelo GitHub Actions.
+
+<p align="center"><img src="docs/img/relatorio.jpg" width="720" alt="Relatório Allure do desafio mobile"></p>
+
+```mermaid
+flowchart LR
+  A[Push no GitHub] --> B[GitHub Actions]
+  B --> C[WebdriverIO + Mocha<br>Page Objects]
+  C --> D[native-demo-app]
+  C --> E[Allure Report]
+  E --> F[GitHub Pages]
+```
+<!-- /vitrine -->
+
 ---
 
 ## 🎯 Objetivo do Projeto
